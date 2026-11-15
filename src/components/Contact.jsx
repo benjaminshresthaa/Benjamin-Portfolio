@@ -45,18 +45,35 @@ export default function Contact() {
     setErrorMessage('');
 
     try {
-      await emailjs.send(
-        'email_benjamin',
-        'template_71xujco',
-        {
-          from_name: formData.name,
-          from_email: formData.email,
-          from_phone: formData.phone || 'Not provided',
-          selected_service: formData.service,
-          message: formData.message,
-        },
-        'cdvWKcl1e0oNF47F_'
-      );
+      const templateParams = {
+        name: formData.name,
+        from_name: formData.name,
+        email: formData.email,
+        from_email: formData.email,
+        phone: formData.phone || 'Not provided',
+        from_phone: formData.phone || 'Not provided',
+        service: formData.service,
+        selected_service: formData.service,
+        message: formData.message,
+        time: new Date().toLocaleString(),
+      };
+
+      try {
+        await emailjs.send(
+          'service_benjamin',
+          'template_s589yx5',
+          templateParams,
+          'O3AjRxN7yRTBJ80EX'
+        );
+      } catch (serviceErr) {
+        // Fallback in case EmailJS registered the Service ID with trailing whitespace
+        await emailjs.send(
+          'service_benjamin ',
+          'template_s589yx5',
+          templateParams,
+          'O3AjRxN7yRTBJ80EX'
+        );
+      }
       setSubmitted(true);
       setFormData({
         name: '',
