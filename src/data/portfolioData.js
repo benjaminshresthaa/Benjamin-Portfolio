@@ -8,7 +8,7 @@ export const personalInfo = {
   ],
   image: "./about-image.png",
   avatar: "./about-image.png",
-  email: "contact.benjaminshrestha@gmail.com",
+  email: "info@benjaminshrestha.com.np",
   whatsapp: "+977 9869009104",
   whatsappUrl: "https://wa.me/9779869009104",
   discord: "benjaminxtha",
