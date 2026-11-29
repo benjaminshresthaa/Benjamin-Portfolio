@@ -3,7 +3,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Work from './components/Work';
 import About from './components/About';
-import Testimonials from './components/Testimonials';
+// import Testimonials from './components/Testimonials';
 import FAQ from './components/FAQ';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -40,7 +40,8 @@ export default function App() {
         <Hero />
         <Work />
         <About />
-        <Testimonials />
+        {/* Social Proof / Testimonials (hidden for now) */}
+        {/* <Testimonials /> */}
         <FAQ />
         <Contact />
       </main>
