@@ -84,6 +84,17 @@ export const projects = [
     isShort: true,
   },
   {
+    id: "cinematic-narrative",
+    title: "Cinematic Narrative Edit",
+    description: "Full narrative flow balancing documentary pacing, atmospheric soundscapes, and color grading.",
+    videoUrl: "./long1.mov",
+    thumbnail: "./thumb_long1.jpg",
+    category: "Long Form",
+    type: "video",
+    featured: true,
+    isShort: false,
+  },
+  {
     id: "linkwave-brand-promo",
     title: "Commercial Ads & Promo",
     description: "Commercial product showcase featuring custom transitions, branding animations, and color grading.",
@@ -91,7 +102,7 @@ export const projects = [
     thumbnail: "./thumb_linkwave.jpg",
     category: "Motion Graphics",
     type: "video",
-    featured: true,
+    featured: false,
     isShort: false,
   },
   {
@@ -104,17 +115,6 @@ export const projects = [
     type: "video",
     featured: false,
     isShort: true,
-  },
-  {
-    id: "cinematic-narrative",
-    title: "Cinematic Narrative Edit",
-    description: "Full narrative flow balancing documentary pacing, atmospheric soundscapes, and color grading.",
-    videoUrl: "./long1.mov",
-    thumbnail: "./thumb_long1.jpg",
-    category: "Long Form",
-    type: "video",
-    featured: false,
-    isShort: false,
   },
 
   // --- Graphic Design / Posters (Separate Artwork) ---
