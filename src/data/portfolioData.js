@@ -116,17 +116,6 @@ export const projects = [
     featured: false,
     isShort: false,
   },
-  {
-    id: "high-retention-talking-head",
-    title: "High-Retention Talking Head",
-    description: "Punchy short-form edit with kinetic subtitles, sound effects, and fast-paced visual hooks.",
-    videoUrl: "./short1.mp4",
-    thumbnail: "./thumb_short1.jpg",
-    category: "Short Form",
-    type: "video",
-    featured: false,
-    isShort: true,
-  },
 
   // --- Graphic Design / Posters (Separate Artwork) ---
   {
