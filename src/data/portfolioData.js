@@ -95,6 +95,17 @@ export const projects = [
     isShort: false,
   },
   {
+    id: "educational-explainer-reel",
+    title: "Motion-Enhanced Talking Head",
+    description: "Short-form explainer featuring torn-paper transitions, animated map & icon callouts, kinetic captions, and retention-focused pacing.",
+    videoUrl: "./short4.mp4",
+    thumbnail: "./thumb_short4.jpg",
+    category: "Short Form",
+    type: "video",
+    featured: false,
+    isShort: true,
+  },
+  {
     id: "linkwave-brand-promo",
     title: "Commercial Ads & Promo",
     description: "Commercial product showcase featuring custom transitions, branding animations, and color grading.",
