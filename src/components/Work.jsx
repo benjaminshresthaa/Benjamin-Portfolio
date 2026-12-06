@@ -89,8 +89,8 @@ export default function Work() {
     return project.category === activeTab;
   });
 
-  const featuredProjects = filteredProjects.filter((p) => p.featured);
-  const moreProjects = filteredProjects.filter((p) => !p.featured);
+  const featuredProjects = activeTab === 'All' ? filteredProjects.filter((p) => p.featured) : [];
+  const moreProjects = activeTab === 'All' ? filteredProjects.filter((p) => !p.featured) : filteredProjects;
 
   return (
     <section id="work" className="bg-muted px-6 py-24 scroll-mt-12">
@@ -177,17 +177,25 @@ export default function Work() {
             className="mb-6 flex items-center justify-between border-b border-gray-200/60 pb-3"
           >
             <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-              {activeTab === 'Posters' ? 'Poster & Graphic Designs' : 'More Work'}
+              {activeTab === 'Posters'
+                ? 'Poster & Graphic Designs'
+                : activeTab === 'All'
+                ? 'More Work'
+                : `${activeTab} Work`}
             </p>
             <span className="text-xs text-muted-foreground font-mono">
-              {moreProjects.length} Items
+              {moreProjects.length} {moreProjects.length === 1 ? 'Item' : 'Items'}
             </span>
           </motion.div>
         )}
 
         {/* More Work Grid */}
         {moreProjects.length > 0 && (
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div
+            className={`grid gap-6 sm:grid-cols-2 ${
+              activeTab === 'All' || activeTab === 'Posters' ? 'lg:grid-cols-4' : 'lg:grid-cols-3'
+            }`}
+          >
             {moreProjects.map((project, idx) => (
               <motion.div
                 key={project.id}
