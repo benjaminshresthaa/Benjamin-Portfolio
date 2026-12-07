@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X } from 'lucide-react';
+import { X, ExternalLink } from 'lucide-react';
 
 export default function VideoModal({ project, onClose }) {
   useEffect(() => {
@@ -109,6 +109,17 @@ export default function VideoModal({ project, onClose }) {
             <p className="mt-1 text-sm text-white/70 max-w-lg mx-auto leading-relaxed">
               {project.description}
             </p>
+            {project.sourceUrl && (
+              <a
+                href={project.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-white/10 px-4 py-1.5 text-xs font-medium text-white/90 transition-colors hover:bg-white/20 hover:text-white"
+              >
+                <span>Watch Original Long-Form Video</span>
+                <ExternalLink size={13} />
+              </a>
+            )}
           </div>
         </motion.div>
       </motion.div>

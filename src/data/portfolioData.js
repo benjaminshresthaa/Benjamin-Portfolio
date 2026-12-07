@@ -95,6 +95,18 @@ export const projects = [
     isShort: false,
   },
   {
+    id: "long-to-short-repurpose",
+    title: "Long-Form to Short-Form Repurpose",
+    description: "Repurposed from a long-form YouTube video into a high-retention vertical reel with 3D motion graphics, tweet-style framing, and kinetic captions.",
+    videoUrl: "./short5.mp4",
+    thumbnail: "./thumb_short5.jpg",
+    sourceUrl: "https://youtu.be/ZhE854z-SOs",
+    category: "Short Form",
+    type: "video",
+    featured: false,
+    isShort: true,
+  },
+  {
     id: "viral-short-form",
     title: "Talking Head Short Form",
     description: "Dynamic TikTok & Instagram Reel cut with retention-focused sound design and visual overlays.",
