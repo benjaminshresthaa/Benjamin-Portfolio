@@ -103,7 +103,7 @@ export const projects = [
     sourceUrl: "https://youtu.be/ZhE854z-SOs",
     category: "Short Form",
     type: "video",
-    featured: false,
+    featured: true,
     isShort: true,
   },
   {
